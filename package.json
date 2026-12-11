@@ -1,0 +1,26 @@
+{
+  "name": "gilgamesh-photography",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.x" },
+  "scripts": {
+    "setup": "node setup.mjs",
+    "test": "node test.mjs",
+    "dev:api": "node --env-file=.env server.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node --env-file=.env server.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "motion": "^11.11.17",
+    "lucide-react": "^0.400.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.11",
+    "@vitejs/plugin-react": "^4.3.3"
+  }
+}
